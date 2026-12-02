@@ -1,9 +1,10 @@
 <div align="center">
 
-# Hi, I'm Md. Tajul Islam 👋
+# Hi, I'm Mohammad Tajul Islam 👋
 ### Senior WordPress & PHP Platform Architect | CRM Integrations, Event-Driven APIs & AI Systems
 
 [![WordPress.org](https://img.shields.io/badge/WordPress.org-Active%20Since%202011-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/tajul2010/)
+[![Envato / ThemeForest](https://img.shields.io/badge/ThemeForest-Commercial%20Author%20(2018--2025)-82B541?style=flat-square&logo=envato&logoColor=white)](https://themeforest.net/item/medidove-health-and-medical-wordpress-theme/24019196)
 [![Packagist](https://img.shields.io/badge/Packagist-wp--service--container-F28D1A?style=flat-square&logo=packagist&logoColor=white)](https://packagist.org/packages/devlinkstudios/wp-service-container)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/webdevtajul/)
 [![Remote Ready](https://img.shields.io/badge/Availability-Global%20Remote%20(EST%20%7C%20GMT%20%7C%20GST%20%7C%20AEST)-10B981?style=flat-square)](#collaboration--availability)
@@ -12,10 +13,11 @@
 
 ---
 
-### 🧭 Engineering Philosophy
-With **10+ years of commercial web engineering experience**, I architect scalable WordPress/Laravel platforms, reusable plugin frameworks, and **fault-tolerant CRM integration pipelines** for B2B and B2B2C workflows. 
+### 🧭 Engineering Philosophy & Commercial Track Record
+With **10+ years of commercial web engineering experience** (active on WordPress.org since 2011), I specialize in architecting scalable WordPress/Laravel platforms, reusable plugin frameworks, and **fault-tolerant CRM integration pipelines** for B2B and B2B2C workflows.
 
-I treat frameworks strictly as delivery tools—isolating pure domain and application logic inside a framework-agnostic `core/` boundary (**Hexagonal & Clean Architecture**) so business modules remain portable across PHP ecosystems without rewrites.
+* **Commercial Product Leadership (ThemeForest, 2018–2025):** Led engineering teams as a **Team Lead** to architect, ship, and scale multiple Envato Elite Author WordPress products (**800+ combined commercial sales**, **4.7–5.0★ ratings**, and **ThemeForest Featured** recognition across *[MediDove](https://themeforest.net/item/medidove-health-and-medical-wordpress-theme/24019196)*, *[Zomata](https://themeforest.net/item/zomata-organic-food-wordpress-theme/23795156)*, *[Kormo](https://themeforest.net/item/kormo-multipurpose-business-corporate-wordpress-theme/22912679)*, and *[Donik](https://themeforest.net/item/donik-charity-fundraising-wordpress-theme/50269309)*)—achieving 98% GTmetrix performance scores, WooCommerce integration, and RTL/WPML compatibility maintained through WordPress 7.x.
+* **Framework-Agnostic Architecture:** I treat frameworks strictly as delivery tools—isolating pure domain and application logic inside a framework-agnostic `core/` boundary (**Hexagonal & Clean Architecture**) so business modules remain portable across PHP ecosystems without rewrites.
 
 ---
 
@@ -24,8 +26,9 @@ I treat frameworks strictly as delivery tools—isolating pure domain and applic
 | Domain | Engineering Capabilities & Patterns |
 | :--- | :--- |
 | **🔄 CRM & Event-Driven Pipelines** | Fault-tolerant integrations with third-party & custom CRMs (**HubSpot, Salesforce/Zoho-ready REST & GraphQL APIs**) via **Transactional Outbox** (`wp_sync_events`), bidirectional webhook listeners (`HMAC-SHA256`), exponential backoff retries, WooCommerce abandoned checkout capture, and E.164 deduplication. |
-| **🤖 AI Lead-Gen & Agents** | Decoupled LLM-powered WordPress chatbots (`[ailgc_chat]`) using structured function/tool calling to qualify visitors and dispatch leads into CRM pipelines via authenticated REST webhooks. |
+| **🤖 AI Lead-Gen & Agents** | Decoupled LLM-powered WordPress chatbots (`[ailgc_chat]`) using structured function/tool calling (`capture_lead`) to qualify visitors and dispatch leads into CRM pipelines via HMAC-signed REST webhooks. |
 | **🧱 Framework-Agnostic Platforms** | PHP 8.2+ (`strict_types`), Laravel, and WordPress systems grounded in **Hexagonal Architecture, Clean Architecture, SOLID, and CQRS** (segregating read-heavy projections from write-heavy transactional row-locking repositories across MySQL & PostgreSQL). |
+| **🎨 Commercial WP & Theme Architecture** | High-performance theme architecture, custom Elementor component libraries, Core Web Vitals optimization (98% GTmetrix), and semantic **Schema.org JSON-LD (AEO)** implementation backed by 7+ years of Envato marketplace leadership. |
 | **🛡️ AI Agent Governance** | Specification-driven workflows (`AGENTS.md`, modular `.claude/rules`, and `DECISIONS.md`) enforcing uniform code quality, DB optimization, and security audits across AI coding assistants. |
 
 ---
@@ -40,9 +43,9 @@ I treat frameworks strictly as delivery tools—isolating pure domain and applic
       <code>PHP 8+</code> <code>WordPress</code> <code>WooCommerce</code> <code>HubSpot API</code>
     </td>
     <td width="50%" valign="top">
-      <h4>💬 <a href="https://github.com/developerTajul/ai-leadgen-chatbot">AI Lead-Gen Chatbot</a></h4>
-      <p>Standalone WordPress chatbot plugin (<code>[ailgc_chat]</code>) leveraging LLM APIs and structured tool-calling to answer visitor queries, qualify prospects, and route leads directly to CRM webhooks.</p>
-      <code>LLM Tool-Calling</code> <code>REST API</code> <code>WordPress</code> <code>JavaScript</code>
+      <h4>💬 <a href="https://github.com/developerTajul/ai-lead-gen-chat">AI Lead-Gen Chatbot</a></h4>
+      <p>Standalone, privacy-first WordPress chatbot plugin (<code>[ailgc_chat]</code>) leveraging LLM APIs and structured tool-calling (<code>capture_lead</code>) to qualify prospects and route leads via HMAC-signed webhooks.</p>
+      <code>LLM Tool-Calling</code> <code>HMAC-SHA256</code> <code>WP-CLI</code> <code>REST API</code>
     </td>
   </tr>
   <tr>
