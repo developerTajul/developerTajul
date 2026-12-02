@@ -1,27 +1,29 @@
-### Senior WordPress & PHP Software Engineer | Framework-Agnostic Architect
+### Senior CRM Integration & Platform Architect | B2B/B2B2C Pipelines, WordPress, Laravel & AI Systems
 
-I am a software engineer with **10+ years of commercial experience** architecting scalable WordPress platforms, reusable component frameworks, and event-driven CRM/API integrations. Focused on **Clean Architecture, SOLID principles, and Domain-Driven Design (DDD)**, I build decoupled systems that bridge modern PHP 8+, Laravel, React, and AI workflows without framework lock-in.
-
----
-
-### Core Engineering Focus
-* **WordPress Platform Architecture:** Custom plugins, modular starter frameworks (`wp-starter`), custom database schemas (`dbDelta`), REST APIs, WP-CLI, and reusable Gutenberg/Elementor components.
-* **CRM Integrations & Event-Driven Pipelines:** Bidirectional HubSpot CRM sync, Transactional Outbox queues, HMAC-SHA256 webhook verification, and E.164 data hygiene (`Lead CRM` / `LeadBridge`).
-* **AI Systems & Technical SEO / AEO:** LLM API integrations with structured tool-calling (`AI Lead-Gen Chatbot`), programmatic Schema.org JSON-LD, and `llms.txt` readiness.
-* **Framework-Agnostic Backend & Frontend:** PHP 8.2+ (`strict_types`), Laravel, React.js, Tailwind CSS, MySQL/PostgreSQL, and Docker.
+I specialize in architecting **fault-tolerant B2B & B2B2C CRM integration pipelines, bidirectional sync engines, and framework-agnostic WordPress/Laravel platforms**. With **10+ years of commercial web engineering experience** (active on WordPress.org since 2011), I treat frameworks strictly as delivery tools—keeping core business logic isolated (`core/`) and portable across PHP ecosystems while building scalable, event-driven customer acquisition systems.
 
 ---
 
-### Featured Systems & Open-Source Work
-
-* **[Lead CRM](https://github.com/developerTajul/lead-crm)** — Event-driven WordPress & WooCommerce to HubSpot CRM integration engine using a Transactional Outbox (`WP-Cron`), bidirectional webhook sync, and E.164 deduplication.
-* **[AI Lead-Gen Chatbot](https://github.com/developerTajul/ai-leadgen-chatbot)** — Decoupled WordPress chatbot plugin powered by LLM APIs and structured tool-calling that captures qualified leads and dispatches them to CRM webhooks.
-* **[wp-service-container](https://github.com/developerTajul/wp-service-container)** — Lightweight, PHP Reflection-based Dependency Injection container published on Packagist for clean WordPress plugin development.
-* **[wp-starter](https://github.com/developerTajul/wp-starter)** — Laravel-inspired WordPress starter plugin featuring custom database migrations, REST routing adapters, and automated CLI rebranding.
-* **[LeadBridge](https://github.com/developerTajul/lead-bridge)** — HubSpot-inspired CRM backend built with Clean & Hexagonal Architecture in Laravel.
-* **[Biblio Library Management System](https://github.com/developerTajul/biblio-library-management-system)** — Framework-agnostic Domain-Driven Design (DDD) and Hexagonal Architecture implementation ported between Laravel and WordPress.
+### Core Engineering & CRM Architecture Focus
+* **B2B & B2B2C CRM Integration Pipelines:** Designing event-driven architectures connecting multi-channel customer touchpoints (WooCommerce orders/abandoned checkouts, forms, Meta Lead Ads, WhatsApp Cloud API, and `n8n` workflows) directly to **HubSpot CRM** via **Transactional Outbox** queues, idempotent webhook listeners (`HMAC-SHA256`), exponential backoff retries, and E.164 deduplication.
+* **AI Lead-Generation & Conversational Agents:** Building decoupled LLM-powered chatbots using structured function/tool calling to qualify visitors and dispatch leads into CRM pipelines via authenticated REST endpoints.
+* **Framework-Agnostic Platform & Database Architecture:** Architecting decoupled PHP 8.2+ (`strict_types`), Laravel, and WordPress systems grounded in **Hexagonal Architecture, Clean Architecture, SOLID principles, and CQRS** (segregating read-heavy projections from write-heavy transactional row-locking repositories across MySQL and PostgreSQL).
+* **Specification-Driven AI Governance:** Enforcing uniform code quality and architectural boundaries across AI coding agents (Claude Code, Cursor) using structured rulesets (`AGENTS.md`, modular `.claude/rules`, and Architecture Decision Records).
 
 ---
 
-### Tech Stack
-`PHP 8.2+` • `WordPress` • `Laravel` • `WooCommerce` • `JavaScript (ES6+)` • `React.js` • `Tailwind CSS` • `MySQL` • `PostgreSQL` • `HubSpot API` • `REST & Webhooks` • `Docker` • `Git`
+### Flagship Systems & Open-Source Work
+
+* **[Lead CRM](https://github.com/developerTajul/lead-crm)** — Production-ready WordPress & WooCommerce to HubSpot CRM integration engine featuring a Transactional Outbox (`wp_sync_events`), bidirectional webhook sync, WooCommerce checkout/abandoned cart capture, Meta Lead Ads/WhatsApp ingestion, and E.164 deduplication.
+* **[AI Lead-Gen Chatbot](https://github.com/developerTajul/ai-leadgen-chatbot)** — Decoupled WordPress chatbot plugin (`[ailgc_chat]`) leveraging LLM APIs and structured tool-calling to qualify prospects and route leads directly to CRM webhooks.
+* **[WP Mini Laravel](https://github.com/developerTajul/wp-mini-laravel)** — Laravel-shaped starter framework for WordPress plugins featuring constructor DI, `register`/`boot` Service Providers, unified `Route` facade (`web.php` & `api.php`), `FormRequest` validation, `JsonResource`, a `Schema` migration engine (`dbDelta()` boundary + MySQL `GET_LOCK()`), zero-config CLI (`php mini`), and one-command automated rebranding.
+* **[devlinkstudios/wp-service-container](https://packagist.org/packages/devlinkstudios/wp-service-container)** ([GitHub](https://github.com/developerTajul/wp-service-container)) — Open-source, Laravel-inspired PSR-11 auto-wiring Dependency Injection container (`psr/container-implementation: 2.0.0`) built with the PHP Reflection API and PHPUnit test coverage for decoupled WordPress plugins.
+* **[LeadBridge](https://github.com/developerTajul/lead-bridge)** — HubSpot-inspired B2B CRM backend built in Laravel using Clean & Hexagonal Architecture across Lead, Contact, Company, Deal, Pipeline, and Activity modules.
+* **[Custom PHP MVC Framework](https://github.com/developerTajul/custom-php-mvc)** — Lightweight PHP 8.2+ MVC framework built from scratch (HTTP lifecycle, middleware pipeline, regex router, and Reflection DI container) to master core framework internals.
+
+---
+
+### Technical Stack
+* **CRM & Event-Driven Systems:** `HubSpot CRM API v3` • `Webhooks (HMAC-SHA256)` • `Transactional Outbox` • `Idempotency` • `Meta Graph / WhatsApp API` • `n8n`
+* **Backend & Databases:** `PHP 8.2+` • `Laravel` • `WordPress Core` • `WooCommerce` • `MySQL / MariaDB` • `PostgreSQL` • `REST APIs` • `WP-CLI`
+* **Frontend, AI & Tooling:** `JavaScript (ES6+)` • `React.js` • `Tailwind CSS` • `LLM Tool Calling` • `Schema.org JSON-LD (AEO)` • `Docker` • `Git`
