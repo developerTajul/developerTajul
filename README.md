@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mohammad Tajul Islam 👋
+# Hi, I'm Md. Tajul Islam 👋
 ### Senior WordPress & PHP Platform Architect | CRM Integrations, Event-Driven APIs & AI Systems
 
 [![WordPress.org](https://img.shields.io/badge/WordPress.org-Active%20Since%202011-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/tajul2010/)
