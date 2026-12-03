@@ -67,7 +67,7 @@ With **10+ years of commercial web engineering experience** (active on WordPress
       <code>Laravel</code> <code>Clean Architecture</code> <code>DDD</code> <code>MySQL</code>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ <a href="https://github.com/developerTajul/custom-php-mvc">Custom PHP MVC Framework</a></h4>
+      <h4>⚙️ <a href="https://github.com/developerTajul/tylax">Custom PHP MVC Framework</a></h4>
       <p>Lightweight PHP 8.2+ MVC framework built from scratch (HTTP lifecycle, middleware pipeline, regex router, and Reflection DI container) to master core framework internals.</p>
       <code>PHP 8.2</code> <code>MVC</code> <code>Middleware</code> <code>Architecture</code>
     </td>
