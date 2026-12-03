@@ -50,7 +50,7 @@ With **10+ years of commercial web engineering experience** (active on WordPress
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/developerTajul/wp-mini-laravel">WP Mini Laravel</a></h4>
+      <h4>⚡ <a href="https://github.com/developerTajul/wp-starter">WP Mini Laravel</a></h4>
       <p>Laravel-shaped starter framework for WordPress plugins with constructor DI, Service Providers, unified <code>Route</code> facade (<code>web.php</code> & <code>api.php</code>), <code>FormRequest</code>, <code>Schema</code> migration engine (<code>dbDelta()</code> + <code>GET_LOCK()</code>), CLI (<code>php mini</code>), and one-command rebranding.</p>
       <code>Laravel Parity</code> <code>CQRS</code> <code>Hexagonal</code> <code>WP-CLI</code>
     </td>
