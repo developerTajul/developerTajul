@@ -14,7 +14,7 @@
 ---
 
 ### 🧭 Engineering Philosophy & Commercial Track Record
-With **8+ years of commercial web engineering experience** (active on WordPress.org since 2011), I specialize in architecting scalable WordPress/Laravel platforms, reusable plugin frameworks, and **fault-tolerant CRM integration pipelines** for B2B and B2B2C workflows.
+With **8+ years of commercial web engineering experience**, I specialize in architecting scalable WordPress/Laravel platforms, reusable plugin frameworks, and **fault-tolerant CRM integration pipelines** for B2B and B2B2C workflows.
 
 - **Commercial Product Leadership (ThemeForest, 2018–2025):** Led engineering teams as a **Team Lead** to architect, ship, and scale **40+ commercial Envato/ThemeForest items** (**1,650+ combined commercial sales**, **4.5–5.0★ ratings**, and **ThemeForest Featured** recognition across *[MediDove](https://themeforest.net/item/medidove-health-and-medical-wordpress-theme/24019196)*, *[Zomata](https://themeforest.net/item/zomata-organic-food-wordpress-theme/23795156)*, *[Kormo](https://themeforest.net/item/kormo-multipurpose-business-corporate-wordpress-theme/22912679)*, and *[Donik](https://themeforest.net/item/donik-charity-fundraising-wordpress-theme/50269309)*)—achieving 98% GTmetrix performance scores, WooCommerce integration, and RTL/WPML compatibility maintained through WordPress 7.x.
 - **Framework-Agnostic Architecture:** I treat frameworks strictly as delivery tools—isolating pure domain and application logic inside a framework-agnostic `core/` boundary (**Hexagonal & Clean Architecture**) so business modules remain portable across PHP ecosystems without rewrites.
